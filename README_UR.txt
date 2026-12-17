@@ -1,12 +1,7 @@
-OnlineAIApps — Android Offline
+Android project - GitHub Actions se APK build
+1. Is folder ke tamam files GitHub repository ke root mein upload karein.
+2. Actions tab kholein. Build workflow .github/workflows/build-apk.yml maujood hai.
+3. Workflow run karein; artifact mein debug APK milegi.
+4. App offline hai; INTERNET permission nahi.
 
-یہ آف لائن Android ابتدائی پروجیکٹ ہے۔ اس میں AI Chatbot، Blog، Tool Guides یا ویب سائٹ کا کوئی لنک نہیں۔
-فی الحال مقامی Image Enhancer شامل ہے: تصویر کھولیں، Enhance دبائیں، پھر Save result کریں۔
-
-APK بنانے کے لیے:
-1) اس فولڈر کو GitHub repository میں اپ لوڈ کریں۔
-2) Actions میں "Build Offline APK" چلائیں۔
-3) مکمل ہونے پر artifact OnlineAIAppsOffline-debug-apk ڈاؤن لوڈ کریں۔
-4) artifact ZIP کھول کر app-debug.apk انسٹال کریں۔
-
-یہ مکمل ویب سائٹ کے تمام PDF/Office/OCR فیچرز کا مکمل پورٹ نہیں ہے؛ موجودہ ورژن میں صرف آف لائن Image Enhancer فعال ہے۔
+Ye initial source build hai, tamam 52 tools ki mukammal implementation nahi. Filhal image processing aur text/security ke chand local tools hain. PDF, OCR, Office conversions, QR aur advanced AI modules baad ke modules mein add karne honge. AI Enhance sirf basic pixel adjustment hai, neural AI nahi.
